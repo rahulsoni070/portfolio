@@ -27,6 +27,16 @@ export const about = [
 
 export const projects = [
   {
+    title: "Twiggy Genie",
+    subtitle: "AI Food-Ordering Agent & MCP Server",
+    period: "Dec 2026",
+    description:
+      "A food-ordering app you can click, chat or speak to, with an 8-tool MCP server for other AI assistants. Diet and allergy rules are enforced in server code, with live order tracking and shared group carts.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "AI SDK", "MCP"],
+    liveUrl: "https://twiggy-genie-three-ruby.vercel.app/",
+    codeUrl: "https://github.com/rahulsoni070/twiggy-genie",
+  },
+  {
     title: "KaviosPix",
     subtitle: "Photo Management REST API & Cloud Storage",
     period: "Sep 2026",
