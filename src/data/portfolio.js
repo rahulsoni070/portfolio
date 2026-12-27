@@ -2,9 +2,9 @@ import { FaGithub, FaLinkedin, FaXTwitter, FaEnvelope, FaHashnode } from "react-
 
 export const personal = {
   name: "Rahul Soni",
-  role: "Backend-Focused Full-Stack Developer",
+  role: "Full Stack Developer (AI-Integrated Apps)",
   tagline:
-    "I build secure REST APIs with Node.js, Express and MongoDB, add AI features with LLM APIs, and ship the React frontend too.",
+    "I build and deploy complete web apps with React, Next.js, Node.js, PostgreSQL and MongoDB, and add LLM agents with safety rules enforced on the server.",
   location: "Jaipur, India · Open to relocation",
   portfolioUrl: "https://rahulsoni.vercel.app/",
   resumeUrl: "/Rahul_Soni_Resume.pdf",
@@ -20,12 +20,22 @@ export const socials = [
 ];
 
 export const about = [
-  "I'm a final-year B.Tech CSE student at JECRC University (graduating June 2027) who enjoys the backend side of things: APIs, auth, data modelling and making systems reliable.",
-  "I've built and deployed full-stack projects with Google OAuth, role-based access, MongoDB aggregation pipelines, Cloudinary uploads and real-time Socket.IO messaging.",
-  "Currently expanding my backend expertise into PostgreSQL, Python/FastAPI, and production-grade AI integrations (LLM APIs, RAG pipelines, and autonomous agents), while regularly publishing technical insights and architectural deep-dives on Hashnode.",
+  "I'm a final-year B.Tech CSE student at JECRC University (graduating June 2027) and a full stack developer who builds and deploys complete web applications, from the React or Next.js frontend to the Node.js API and the database behind it.",
+  "Most recently I shipped Twiggy Genie, a live AI food-ordering agent with its own MCP server, server-side safety guardrails and an automated evaluation suite. I built it for the AI Engineer track of India AI Open 2026.",
+  "I've also built apps with Google OAuth, role-based access, MongoDB aggregation pipelines, Cloudinary uploads and real-time Socket.IO messaging, and I write about my work on Hashnode.",
 ];
 
 export const projects = [
+  {
+    title: "Twiggy Genie",
+    subtitle: "AI Food-Ordering Agent & MCP Server",
+    period: "Dec 2026",
+    description:
+      "A food-ordering app you can click, chat or speak to, with an 8-tool MCP server for other AI assistants. Diet and allergy rules are enforced in server code, with live order tracking and shared group carts.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "AI SDK", "MCP"],
+    liveUrl: "https://twiggy-genie-three-ruby.vercel.app/",
+    codeUrl: "https://github.com/rahulsoni070/twiggy-genie",
+  },
   {
     title: "KaviosPix",
     subtitle: "Photo Management REST API & Cloud Storage",
@@ -80,9 +90,11 @@ export const projects = [
 
 
 export const skills = {
-  Backend: ["Node.js", "Express.js", "REST APIs", "JWT", "Google OAuth 2.0", "bcrypt", "Role-based access", "Socket.IO", "Multer", "Cloudinary"],
-  Database: ["MongoDB", "Mongoose", "Indexes", "Aggregation pipelines", "MongoDB Atlas"],
-  Frontend: ["React.js", "Redux", "React Router", "Axios", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"],
-  Languages: ["JavaScript (ES6+)", "TypeScript", "C++", "C"],
-  Tools: ["Git", "GitHub", "Postman", "Vercel", "Render"],
+  Frontend: ["React.js", "Next.js", "Redux", "React Router", "Tailwind CSS", "HTML5", "CSS3", "Recharts"],
+  Backend: ["Node.js", "Express.js", "REST APIs", "JWT", "Google OAuth 2.0", "bcrypt", "Role-based access", "Socket.IO", "SSE"],
+  "AI / LLM": ["LLM agents", "Tool calling", "Model Context Protocol (MCP)", "Vercel AI SDK", "OpenRouter & Gemini APIs", "Prompt engineering", "Structured outputs (Zod)", "Guardrails", "LLM evaluation"],
+  Databases: ["PostgreSQL", "Transactions & row locking", "Indexes", "Drizzle ORM", "MongoDB", "Aggregation pipelines"],
+  Languages: ["JavaScript (ES6+)", "TypeScript", "Python", "SQL", "C++"],
+  "Tools & Cloud": ["Git", "GitHub", "Vitest", "Postman", "Vercel", "Render", "Neon", "Cloudinary", "Claude Code"],
+  "Core CS": ["Data Structures & Algorithms (C++)", "OOP", "DBMS", "Operating Systems", "Computer Networks"],
 };
